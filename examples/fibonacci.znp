@@ -1,0 +1,4 @@
+# Simple Fibonacci in Zenith DSL
+LOAD 1
+LOAD 1
+ADD
